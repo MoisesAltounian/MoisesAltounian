@@ -27,6 +27,8 @@ My experience spans both **software and hardware development**. On the software 
 - 🔬 **Design Verification:** SystemVerilog, UVM and assertion-based verification of integrated circuits
 - ⚙️ **Embedded Systems:** microcontrollers, sensors and control in C
 
+
+
 ## 🛠️ Languages & Tools
 
 
@@ -87,6 +89,8 @@ My experience spans both **software and hardware development**. On the software 
 - Participated in strategic management and organizational initiatives.
 - Worked on web development and database integration using **SQL and Prisma**
 
+
+
 ## 🚀 Featured Projects
 
 <table>
@@ -94,6 +98,7 @@ My experience spans both **software and hardware development**. On the software 
 <td width="50%" valign="top">
 
 <div align="center">
+
   
 ### 🌡️ Vaccine Cold-Chain Monitor
 
@@ -117,6 +122,7 @@ Embedded system that monitors temperature and controls ventilation in a vaccine 
 <td width="50%" valign="top">
 
 <div align="center">
+
   
 ### 🎵 LSTM Music Generator
   
