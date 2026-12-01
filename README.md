@@ -54,12 +54,15 @@ I've worked on AI-powered applications, neural network models, embedded systems,
 ![Digital Design](https://img.shields.io/badge/Digital_Design-6C757D?style=for-the-badge)
 ![MSP430](https://img.shields.io/badge/MSP430-CC0000?style=for-the-badge)
 
-### 🧰 Tools & Frameworks
+### 🧰 AI & Machine Learning
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### 🧰 Tools & Frameworks
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -95,8 +98,12 @@ I've worked on AI-powered applications, neural network models, embedded systems,
 
 ### 🌡️ Vaccine Cold-Chain Monitor
 Embedded system that monitors temperature and controls ventilation in a vaccine storage chamber.
+- Developed an embedded system to monitor temperature in a vaccine storage chamber.
+- Implemented sensor data acquisition, temperature monitoring, and PWM-based fan control.
+- Integrated an LCD through I²C communication.
+- Used timers, interrupts, and a superloop architecture.
 
-`C` `MSP430F5529` `ADC` `PWM` `I²C`
+`Embedded Systems` `C` `MSP430` `ADC` `PWM` `I²C`
 
 [![Visit repository](https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
 
@@ -105,8 +112,12 @@ Embedded system that monitors temperature and controls ventilation in a vaccine 
 
 ### 🎵 LSTM Music Generator
 Neural network that composes music from MIDI files, predicting pitch, duration and gaps between notes.
+- Developed a recurrent neural network to generate musical sequences from MIDI compositions.
+- Built a data processing pipeline for musical information.
+- Implemented multitask prediction of pitch, note duration, and intervals between notes.
+- Currently revisiting and improving the project.
 
-`Python` `TensorFlow` `Keras` `PrettyMIDI`
+`AI` `Python` `TensorFlow` `Keras` `PrettyMIDI`
 
 [![Visit repository](https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
 
@@ -124,55 +135,3 @@ Neural network that composes music from MIDI files, predicting pitch, duration a
 <p align="center">
   <i>Always learning, building and exploring new technologies.</i>
 </p>
-
-## 🛠️ Languages and Tools
-
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,rust,ts" alt="Python, C, C++, Rust and TypeScript" />
-</p>
-
-### AI & Machine Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,py" alt="TensorFlow and Python" />
-</p>
-
-`Keras` · `LSTM` · `NumPy` · `Pandas` · `PrettyMIDI`
-
-### Software Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,html,css,prisma,git,github" alt="React, HTML, CSS, Prisma, Git and GitHub" />
-</p>
-
-`SQL` · `Google Colab`
-
-### Digital Design & Verification
-
-`SystemVerilog` · `SVA` · `UVM` · `Design Verification` · `Digital Design`
-
-### Embedded Systems
-
-`MSP430` · `Embedded C` · `ADC` · `PWM` · `I²C` · `Microcontrollers`
-
-## 🚀 Featured Projects
-
-### Vaccine Cold-Chain Monitoring System
-*Embedded Systems · C · MSP430F5529*
-
-- Developed an embedded system to monitor temperature in a vaccine storage chamber.
-- Implemented sensor data acquisition, temperature monitoring, and PWM-based fan control.
-- Integrated an LCD through I²C communication.
-- Used timers, interrupts, and a superloop architecture.
-
-### LSTM Music Generation
-*Artificial Intelligence · Python · TensorFlow · Keras*
-
-- Developed a recurrent neural network to generate musical sequences from MIDI compositions.
-- Built a data processing pipeline for musical information.
-- Implemented multitask prediction of pitch, note duration, and intervals between notes.
-- Currently revisiting and improving the project.
-
-[Explore all my repositories](https://github.com/ogmoises?tab=repositories)
