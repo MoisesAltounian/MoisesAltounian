@@ -102,10 +102,14 @@ My experience spans both **software and hardware development**. On the software 
 
 </div>
 
+<div align="justify">
+
 Embedded system for monitoring and controlling environmental conditions in a vaccine storage chamber.
 
 - Implemented temperature and light monitoring using sensors and ADC data acquisition, with automated ventilation control through PWM.
 - Integrated an I²C LCD interface, developing the firmware using timers, interrupts, and a superloop architecture.
+
+</div>
 
 <div align="center">
 
@@ -124,10 +128,14 @@ Embedded system for monitoring and controlling environmental conditions in a vac
 
 </div>
 
+<div align="justify">
+
 Recurrent neural network for automatic music generation from MIDI files, predicting pitch, duration and gaps between notes.
 
 - Developed a data processing pipeline to extract and represent musical sequences from MIDI files.
 - Implemented a multitask LSTM model to predict note pitch, duration, and intervals, enabling the generation of new musical compositions.
+
+</div>
 
 <div align="center">
 
