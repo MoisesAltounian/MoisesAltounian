@@ -105,7 +105,7 @@ My experience spans both **software and hardware development**. On the software 
 Embedded system for monitoring and controlling environmental conditions in a vaccine storage chamber.
 
 - Implemented temperature and light monitoring using sensors and ADC data acquisition, with automated ventilation control through PWM.
-- Integrated an I²C LCD interface and developed the firmware using timers, interrupts, and a superloop architecture.
+- Integrated an I²C LCD interface, developing the firmware using timers, interrupts, and a superloop architecture.
 
 <div align="center">
 
