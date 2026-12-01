@@ -27,7 +27,7 @@ My experience spans both **software and hardware development**. On the software 
 - 🔬 **Design Verification:** SystemVerilog, UVM and assertion-based verification of integrated circuits
 - ⚙️ **Embedded Systems:** microcontrollers, sensors and control in C
 
-
+<p>&nbsp;</p>
 
 ## 🛠️ Languages & Tools
 
@@ -64,7 +64,7 @@ My experience spans both **software and hardware development**. On the software 
 ![GitHub](https://img.shields.io/badge/GitHub-555555?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-363636?style=for-the-badge&logo=linux&logoColor=white)
 
-
+<p>&nbsp;</p>
 
 ## 💼 Professional Experience
 
