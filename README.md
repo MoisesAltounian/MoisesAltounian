@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨🏻‍💻 Moises Altounian
+# Moises Altounian
 
 **AI & Software Developer · Design Verification Engineer**
 
