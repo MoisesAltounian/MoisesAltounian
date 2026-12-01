@@ -23,9 +23,9 @@ I'm a Computer Engineering student at the **University of Brasília (UnB)**, int
 
 My experience spans both **software and hardware development**. On the software side, I build **AI-powered applications**, from neural network models to web platforms that process user input and generate business plans. On the hardware side, I work with **integrated circuit design verification** and develop **embedded systems**, combining programming with microcontrollers and electronic components.
 
-- 🤖 **AI & software:** neural networks, machine learning and web applications
-- 🔬 **Design verification:** SystemVerilog, UVM and assertion-based verification of integrated circuits
-- ⚙️ **Embedded systems:** microcontrollers, sensors and control in C
+- 🤖 **AI & Software:** neural networks, machine learning and web applications
+- 🔬 **Design Verification:** SystemVerilog, UVM and assertion-based verification of integrated circuits
+- ⚙️ **Embedded Systems:** microcontrollers, sensors and control in C
 
 ## 🛠️ Languages & Tools
 
@@ -84,7 +84,7 @@ My experience spans both **software and hardware development**. On the software 
 - Participated in strategic management and organizational initiatives.
 - Worked on web development and database integration using **SQL and Prisma**
 
-## 🚀 Featured projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
