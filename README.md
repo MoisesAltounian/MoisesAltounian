@@ -90,30 +90,48 @@ My experience spans both **software and hardware development**. On the software 
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
+  
 ### 🌡️ Vaccine Cold-Chain Monitor
+
+`Embedded Systems` `C` `MSP430` `ADC` `PWM` `I²C`
+
+</div>
+
 Embedded system that monitors temperature and controls ventilation in a vaccine storage chamber.
 - Developed an embedded system to monitor temperature in a vaccine storage chamber.
 - Implemented sensor data acquisition, temperature monitoring, and PWM-based fan control.
 - Integrated an LCD through I²C communication.
 - Used timers, interrupts, and a superloop architecture.
 
-`Embedded Systems` `C` `MSP430` `ADC` `PWM` `I²C`
+<div align="center">
 
-[![Visit repository](https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
+[![Visit Repository](https://img.shields.io/badge/Visit_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
+<div align="center">
+  
 ### 🎵 LSTM Music Generator
+  
+`AI` `Python` `TensorFlow` `Keras` `PrettyMIDI`
+
+</div>
+
 Neural network that composes music from MIDI files, predicting pitch, duration and gaps between notes.
 - Developed a recurrent neural network to generate musical sequences from MIDI compositions.
 - Built a data processing pipeline for musical information.
 - Implemented multitask prediction of pitch, note duration, and intervals between notes.
 - Currently revisiting and improving the project.
 
-`AI` `Python` `TensorFlow` `Keras` `PrettyMIDI`
+<div align="center">
 
-[![Visit repository](https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
+[![Visit Repository](https://img.shields.io/badge/Visit_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
+
+</div>
 
 </td>
 </tr>
@@ -121,7 +139,7 @@ Neural network that composes music from MIDI files, predicting pitch, duration a
 
 <div align="center">
 
-[![Visit All Repositories](https://img.shields.io/badge/Visit_All_Repositories-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises?tab=repositories)
+[![Visit All Repositories](https://img.shields.io/badge/Visit_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises?tab=repositories)
 
 </div>
 
