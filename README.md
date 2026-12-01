@@ -72,24 +72,21 @@ My experience spans both **software and hardware development**. On the software 
 *Sep 2026 – Present*
 
 - Participating in the development of an integrated circuit for monitoring and protecting rechargeable batteries.
-- Working in the **Design Verification** area.
+- Working in **Design Verification**, applying concepts and methodologies for integrated circuit verification.
   
 ### 🤖 AI & Software Developer — Educa Impacto
 *Jan 2026 – Present*
 
-- Contributing to an **AI-powered web platform** focused on interactive learning and business planning for entrepreneurs.
-- Participating in the definition of AI requirements, interpretation of user responses, and automated business plan generation.
-- Developing interfaces and user flows using **React and TypeScript**.
-- Contributing to product evolution and coordination of development activities.
+- Developing an **AI-powered web platform** focused on interactive learning and business planning for entrepreneurs.
+- Contributing to AI requirements definition, user response interpretation, automated business plan generation, and product evolution.
 
 ### 🏢 Director of People Management & Web Developer — Struct
 *Junior Enterprise of Computer Engineering, UnB | Jan 2025 – Dec 2025*
 
-- Managed people-related processes and contributed to team development and organizational structure.
-- Participated in strategic management and organizational initiatives.
-- Worked on web development and database integration using **SQL and Prisma**
+- Managed people-related processes and contributed to strategic management, team development and organizational structure.
+- Worked on web development and database integration using **SQL and Prisma**.
 
-
+<p>&nbsp;</p>
 
 ## 🚀 Featured Projects
 
@@ -106,15 +103,13 @@ My experience spans both **software and hardware development**. On the software 
 
 </div>
 
-Embedded system that monitors temperature and controls ventilation in a vaccine storage chamber.
-- Developed an embedded system to monitor temperature in a vaccine storage chamber.
-- Implemented sensor data acquisition, temperature monitoring, and PWM-based fan control.
-- Integrated an LCD through I²C communication.
-- Used timers, interrupts, and a superloop architecture.
+Embedded system for monitoring and controlling environmental conditions in a vaccine storage chamber.
+- Implemented temperature and light monitoring using sensors and ADC data acquisition, with automated ventilation control through PWM.
+- Integrated an I²C LCD interface and developed the firmware using timers, interrupts, and a superloop architecture.
 
 <div align="center">
 
-[![Visit Repository](https://img.shields.io/badge/Visit_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
+[![Visit Repository](https://img.shields.io/badge/Visit_Repository-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian/Sistema-Controle-de-Vacinas)
 
 </div>
 
@@ -130,11 +125,9 @@ Embedded system that monitors temperature and controls ventilation in a vaccine 
 
 </div>
 
-Neural network that composes music from MIDI files, predicting pitch, duration and gaps between notes.
-- Developed a recurrent neural network to generate musical sequences from MIDI compositions.
-- Built a data processing pipeline for musical information.
-- Implemented multitask prediction of pitch, note duration, and intervals between notes.
-- Currently revisiting and improving the project.
+Recurrent neural network for automatic music generation from MIDI files, predicting pitch, duration and gaps between notes.
+- Developed a data processing pipeline to extract and represent musical sequences from MIDI files.
+- Implemented a multitask LSTM model to predict note pitch, duration, and intervals, enabling the generation of new musical compositions.
 
 <div align="center">
 
@@ -148,7 +141,7 @@ Neural network that composes music from MIDI files, predicting pitch, duration a
 
 <div align="center">
 
-[![Visit All Repositories](https://img.shields.io/badge/Visit_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises?tab=repositories)
+[![Visit All Repositories](https://img.shields.io/badge/Visit_All_Repositories-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian?tab=repositories)
 
 </div>
 
