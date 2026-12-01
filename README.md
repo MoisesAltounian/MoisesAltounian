@@ -100,7 +100,7 @@ My experience spans both **software and hardware development**. On the software 
 
 <div align="center">
 
-### 🌡️ Vaccine Cold-Chain Monitor
+### 🌡️ Vaccine Storage Monitoring System
 
 `Embedded Systems` `C` `MSP430` `ADC` `PWM` `I²C`
 
@@ -117,7 +117,7 @@ Embedded system for monitoring and controlling environmental conditions in a vac
 
 <div align="center">
 
-[![Visit Repository](https://img.shields.io/badge/Visit_Repository-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian/Sistema-Controle-de-Vacinas)
+[![Visit Repository](https://img.shields.io/badge/Visit_Repository-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian/Vaccine-Storage-Monitoring-System)
 
 </div>
 
