@@ -2,9 +2,9 @@
 
 # 👨🏻‍💻 Moises Altounian
 
-**AI & Software Developer · Design Verification**
+**AI & Software Developer · Microelectronics Design Verification**
 
-**`AI & Software Developer`** **`Microelectronics Design Verification`**
+
 
 🎓 Computer Engineering student at UnB
 
