@@ -104,9 +104,9 @@ My experience spans both **software and hardware development**. On the software 
 
 `Embedded Systems` `C` `MSP430` `ADC` `PWM` `I²C`
 
-</div>
-
 Embedded system for monitoring and controlling environmental conditions in a vaccine storage chamber.
+
+</div>
 
 <div align="justify">
 
@@ -130,9 +130,9 @@ Embedded system for monitoring and controlling environmental conditions in a vac
 
 `AI` `Python` `TensorFlow` `Keras` `PrettyMIDI`
 
-</div>
-
 Recurrent neural network for automatic music generation from MIDI files, predicting pitch, duration and gaps between notes.
+
+</div>
 
 <div align="justify">
 
