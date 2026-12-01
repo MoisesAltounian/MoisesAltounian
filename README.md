@@ -21,7 +21,7 @@
 
 I'm a Computer Engineering student at the **University of Brasília (UnB)**, interested in building technology and exploring areas such as Artificial Intelligence, Machine Learning, Software Engineering, Embedded Systems, and Microelectronics.
 
-My experience spans both **software and hardware development**. On the software side, I build **AI-powered applications**, from neural network models to web platforms that process user input and generate business plans. On the hardware side, I work with **integrated circuit design verification** and develop **embedded systems**, combining programming with microcontrollers and electronic components.
+My experience spans both **software and hardware development**. On the software side, I build **AI-powered applications**, from neural network models to web platforms that process user inputs to generate business plans. On the hardware side, I work with **integrated circuit design verification** and develop **embedded systems**, combining programming with microcontrollers and electronic components.
 
 - 🤖 **AI & Software:** neural networks, machine learning and web applications
 - 🔬 **Design Verification:** SystemVerilog, UVM and assertion-based verification of integrated circuits
@@ -29,37 +29,44 @@ My experience spans both **software and hardware development**. On the software 
 
 ## 🛠️ Languages & Tools
 
+
 **💻 Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-30363D?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-30363D?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-30363D?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-30363D?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-30363D?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-30363D?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-4B8FEA?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-2563EB?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-4B8FEA?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4B8FEA?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **🔬 Microelectronics & Hardware**
 
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-30363D?style=for-the-badge)
-![UVM](https://img.shields.io/badge/UVM-30363D?style=for-the-badge)
-![SVA](https://img.shields.io/badge/SVA-30363D?style=for-the-badge)
-![Digital Design](https://img.shields.io/badge/Digital_Design-30363D?style=for-the-badge)
-![MSP430](https://img.shields.io/badge/MSP430-30363D?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-2563EB?style=for-the-badge)
+![UVM](https://img.shields.io/badge/UVM-4B8FEA?style=for-the-badge)
+![SVA](https://img.shields.io/badge/SVA-2563EB?style=for-the-badge)
+![Digital Design](https://img.shields.io/badge/Digital_Design-4B8FEA?style=for-the-badge)
+![MSP430](https://img.shields.io/badge/MSP430-2563EB?style=for-the-badge)
 
 **🧠 AI & Machine Learning**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-30363D?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-30363D?style=for-the-badge&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-30363D?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-30363D?style=for-the-badge&logo=pandas&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2563EB?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-4B8FEA?style=for-the-badge&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-2563EB?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-4B8FEA?style=for-the-badge&logo=pandas&logoColor=white)
 
 **🧰 Tools & Frameworks**
 
-![React](https://img.shields.io/badge/React-30363D?style=for-the-badge&logo=react&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-30363D?style=for-the-badge&logo=prisma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-30363D?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-30363D?style=for-the-badge&logo=linux&logoColor=white)
+![React](https://img.shields.io/badge/React-2563EB?style=for-the-badge&logo=react&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-4B8FEA?style=for-the-badge&logo=prisma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2563EB?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-4B8FEA?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-2563EB?style=for-the-badge&logo=linux&logoColor=white)
+
+
+
+
+
+
 
 ## 💼 Professional Experience
 
