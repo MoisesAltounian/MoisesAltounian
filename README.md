@@ -27,37 +27,39 @@ My experience spans both **software and hardware development**. On the software 
 - 🔬 **Design verification:** SystemVerilog, UVM and assertion-based verification of integrated circuits
 - ⚙️ **Embedded systems:** microcontrollers, sensors and control in C
 
-## 🛠️ Languages and Tools
+## 🛠️ Languages & Tools
 
-### 💻 Programming Languages
+**💻 Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-30363D?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-30363D?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-30363D?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-30363D?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-30363D?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-30363D?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🔬 Microelectronics & Hardware
+**🔬 Microelectronics & Hardware**
 
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-005F73?style=for-the-badge)
-![UVM](https://img.shields.io/badge/UVM-0A9396?style=for-the-badge)
-![SVA](https://img.shields.io/badge/SVA-3A7D6B?style=for-the-badge)
-![Digital Design](https://img.shields.io/badge/Digital_Design-6C757D?style=for-the-badge)
-![MSP430](https://img.shields.io/badge/MSP430-CC0000?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-30363D?style=for-the-badge)
+![UVM](https://img.shields.io/badge/UVM-30363D?style=for-the-badge)
+![SVA](https://img.shields.io/badge/SVA-30363D?style=for-the-badge)
+![Digital Design](https://img.shields.io/badge/Digital_Design-30363D?style=for-the-badge)
+![MSP430](https://img.shields.io/badge/MSP430-30363D?style=for-the-badge)
 
-### 🧰 AI & Machine Learning
+**🧠 AI & Machine Learning**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-30363D?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-30363D?style=for-the-badge&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-30363D?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-30363D?style=for-the-badge&logo=pandas&logoColor=white)
 
-### 🧰 Tools & Frameworks
+**🧰 Tools & Frameworks**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![React](https://img.shields.io/badge/React-30363D?style=for-the-badge&logo=react&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-30363D?style=for-the-badge&logo=prisma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-30363D?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-30363D?style=for-the-badge&logo=linux&logoColor=white)
 
 ## 💼 Professional Experience
 
@@ -119,7 +121,7 @@ Neural network that composes music from MIDI files, predicting pitch, duration a
 
 <div align="center">
 
-[📂 Explore all repositories](https://github.com/ogmoises?tab=repositories)
+[![Visit All Repositories](https://img.shields.io/badge/Visit_All_Repositories-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises?tab=repositories)
 
 </div>
 
