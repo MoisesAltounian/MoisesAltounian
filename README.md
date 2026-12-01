@@ -2,7 +2,7 @@
 
 # 👨🏻‍💻 Moises Altounian
 
-**AI & Software Developer · Microelectronics Design Verification**
+**AI & Software Developer · Design Verification Engineer**
 
 
 
