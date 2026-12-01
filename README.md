@@ -96,7 +96,6 @@ My experience spans both **software and hardware development**. On the software 
 
 <div align="center">
 
-  
 ### 🌡️ Vaccine Cold-Chain Monitor
 
 `Embedded Systems` `C` `MSP430` `ADC` `PWM` `I²C`
@@ -104,6 +103,7 @@ My experience spans both **software and hardware development**. On the software 
 </div>
 
 Embedded system for monitoring and controlling environmental conditions in a vaccine storage chamber.
+
 - Implemented temperature and light monitoring using sensors and ADC data acquisition, with automated ventilation control through PWM.
 - Integrated an I²C LCD interface and developed the firmware using timers, interrupts, and a superloop architecture.
 
@@ -118,20 +118,20 @@ Embedded system for monitoring and controlling environmental conditions in a vac
 
 <div align="center">
 
-  
 ### 🎵 LSTM Music Generator
-  
+
 `AI` `Python` `TensorFlow` `Keras` `PrettyMIDI`
 
 </div>
 
 Recurrent neural network for automatic music generation from MIDI files, predicting pitch, duration and gaps between notes.
+
 - Developed a data processing pipeline to extract and represent musical sequences from MIDI files.
 - Implemented a multitask LSTM model to predict note pitch, duration, and intervals, enabling the generation of new musical compositions.
 
 <div align="center">
 
-[![Visit Repository](https://img.shields.io/badge/Visit_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ogmoises/REPO-LSTM)
+[![Visit Repository](https://img.shields.io/badge/Visit_Repository-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian/REPO-LSTM)
 
 </div>
 
@@ -141,11 +141,9 @@ Recurrent neural network for automatic music generation from MIDI files, predict
 
 <div align="center">
 
+
+
 [![Visit All Repositories](https://img.shields.io/badge/Visit_All_Repositories-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian?tab=repositories)
 
 </div>
-
-
-<p align="center">
-  <i>Always learning, building and exploring new technologies.</i>
-</p>
+</table>
