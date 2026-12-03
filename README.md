@@ -51,7 +51,8 @@ My experience spans both **software and hardware development**. On the software 
 ![UVM](https://img.shields.io/badge/UVM-555555?style=for-the-badge)
 ![SVA](https://img.shields.io/badge/SVA-363636?style=for-the-badge)
 ![Digital Design](https://img.shields.io/badge/Digital_Design-555555?style=for-the-badge)
-![MSP430](https://img.shields.io/badge/MSP430-363636?style=for-the-badge)
+![Embedded C](https://img.shields.io/badge/Embedded_C-363636?style=for-the-badge)
+![MSP430](https://img.shields.io/badge/MSP430-555555?style=for-the-badge)
 
 **🧠 AI & Machine Learning**
 
