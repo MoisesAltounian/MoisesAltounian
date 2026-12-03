@@ -143,7 +143,7 @@ Recurrent neural network for automatic music generation from MIDI files, predict
 
 <div align="center">
 
-[![Visit Repository](https://img.shields.io/badge/Visit_Repository-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian/REPO-LSTM)
+[![Visit Repository](https://img.shields.io/badge/Visit_Repository-363636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoisesAltounian/LSTM-Music-Generator)
 
 </div>
 
