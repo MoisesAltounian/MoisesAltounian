@@ -56,9 +56,11 @@ My experience spans both **software and hardware development**. On the software 
 **🧠 AI & Machine Learning**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-363636?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-555555?style=for-the-badge&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-363636?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-555555?style=for-the-badge&logo=pandas&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-555555?style=for-the-badge&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-363636?style=for-the-badge&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-555555?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-363636?style=for-the-badge&logo=pandas&logoColor=white)
+
 
 **🧰 Tools & Frameworks**
 
