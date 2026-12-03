@@ -85,7 +85,7 @@ My experience spans both **software and hardware development**. On the software 
 - Contributing to AI requirements definition, user response interpretation, automated business plan generation, and product evolution.
 
 ### 🏢 Director of People Management & Web Developer — Struct
-*Junior Enterprise of Computer Engineering, UnB | Jan 2025 – Dec 2025*
+*Junior Enterprise of Computer Engineering, UnB | Nov 2024 – Jan 2026*
 
 - Managed people-related processes and contributed to strategic management, team development and organizational structure.
 - Worked on web development and database integration using **SQL and Prisma**.
